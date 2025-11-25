@@ -9,23 +9,23 @@ def muestra_posteriores(numero,correlativo):
 #muestra_posteriores(numero,correlativo):
 
 def devuelve_numeros():
-    #pedir un número
+    #pedir un nÃºmero
     numero=input("Dame un numero: ")
     correlativo=input("Cuantos numeros anteriores y posteriores quieres: ")
-    #mostrar por pantalla los tres números anteriores
+    #mostrar por pantalla los tres nÃºmeros anteriores
     muestra_anteriores(numero,correlativo)
-    #mostrar por pantalla los tres números posteriores
+    #mostrar por pantalla los tres nÃºmeros posteriores
     muestra_posteriores(numero,correlativo)
    
 devuelve_numeros()
 
 
-#Escriba un programa que pida un número y devuelva la suma de sus dígitos.
+#Escriba un programa que pida un nÃºmero y devuelva la suma de sus dÃ­gitos.
 #Por ejemplo, si introduce el 243 devuelve 9.
 
 def suma_digitos():
-    #Pedir un número y lo leo como una cadena
-    numero=raw_input("Dime un número de varias cifras: ")
+    #Pedir un nÃºmero y lo leo como una cadena
+    numero=raw_input("Dime un nÃºmero de varias cifras: ")
     longitud=len(numero)
     suma=0
     for cont in range(0,longitud):
@@ -37,12 +37,12 @@ suma_digitos()
 ___________________________
 #de otro modo
 
-#Escriba un programa que pida un número y devuelva la suma de sus dígitos.
+#Escriba un programa que pida un nÃºmero y devuelva la suma de sus dÃ­gitos.
 #Por ejemplo, si introduce el 243 devuelve 9.
 
 def suma_digitos_2():
-    #Pedir un número y lo leo como un entero
-    numero=input("Dime un número de varias cifras: ")
+    #Pedir un nÃºmero y lo leo como un entero
+    numero=input("Dime un nÃºmero de varias cifras: ")
     suma=0
     permanecer=True#Mientras permanecer sea verdadero, el programa esta atrapado
     #en un bucle.
@@ -51,7 +51,7 @@ def suma_digitos_2():
         numero=numero/10
         print("suma= "+str(suma)+"numero= "+str(numero))
         if(numero<10):
-            suma=suma+numero#Sumo el último cociente
+            suma=suma+numero#Sumo el Ãºltimo cociente
             permanecer=False
     print(suma)
    
