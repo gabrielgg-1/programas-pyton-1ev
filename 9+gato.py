@@ -37,7 +37,7 @@ def calculadora():
         n1=input("Introduce un numero: ")
         n2=input("Introduce otro numero: ")
         respuesta=0
-        #muestra el menú y lee la opcion
+        #muestra el menÃº y lee la opcion
         opcion=muestra_menu()
         if(n2==0 and opcion==4):
             print("ERROR: vas a dividir para cero. Elige otros dos numeros.")
